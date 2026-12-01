@@ -1,2 +1,2 @@
 # AdventOfCode2026
-Doing fun tasks
+Every day my tries to pass the AdventOfCode will be in the corresponding folders

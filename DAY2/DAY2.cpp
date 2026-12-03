@@ -93,6 +93,9 @@ int main()
 	
 	best_dist = r_count * 6 + 5 + (v_count - 1) * 6 + 5 + (b_count - 1) * 6 + 5 + (g_count - 1) * 6 + 5 + (y_count - 1) * 6 + 5 + (o_count - 1) * 6 + skipped_steps_from_the_back;
 
-
 	cout << dist << endl << best_dist << endl;
+
+	MyReadFile.close();
+
+	return 0;
 }

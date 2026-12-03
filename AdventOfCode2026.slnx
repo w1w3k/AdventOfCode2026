@@ -5,4 +5,5 @@
   </Configurations>
   <Project Path="DAY1/DAY1.vcxproj" Id="f5693af1-e489-4456-a670-b4c78df7531b" />
   <Project Path="DAY2/DAY2.vcxproj" Id="54333b91-0ce4-486d-95ff-6cfb5b9f5283" />
+  <Project Path="DAY3/DAY3.vcxproj" Id="bff4275a-5449-42b7-87fb-d3c08658b950" />
 </Solution>
